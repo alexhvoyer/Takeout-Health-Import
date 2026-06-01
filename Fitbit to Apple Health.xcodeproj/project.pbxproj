@@ -6,23 +6,100 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0FBC5654D27D86423E4EE8C7 /* Fitbit to Apple Health Widget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 78EAC5CBA7EE42147D7E0B7C /* Fitbit to Apple Health Widget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		70E26DA7DB4A708705398123 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1603D0D89B4469D897A33DC /* SwiftUI.framework */; };
+		A001000000000000000A0001 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = A001000000000000000A0003 /* ZIPFoundation */; };
+		D2F82E7A401477B7B358B8D2 /* ActivityKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DD8E7738132B5E8AB258E5B /* ActivityKit.framework */; };
+		EA2F516028A91AB20486B07B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 442672CF4A8B193F36AB77E7 /* WidgetKit.framework */; };
+		FC9BB97014B121C11E7EC680 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A370888771904C09739AD07E /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D02C66C7366D598212ED2D96 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 608DB9772FC18C0400148FAA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 21B4151442564DDD6187B4B7;
+			remoteInfo = "Fitbit to Apple Health Widget";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F24BE557C2364D4D2952A1FE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0FBC5654D27D86423E4EE8C7 /* Fitbit to Apple Health Widget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		442672CF4A8B193F36AB77E7 /* WidgetKit.framework */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		608DB97F2FC18C0400148FAA /* Fitbit to Apple Health.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Fitbit to Apple Health.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		78EAC5CBA7EE42147D7E0B7C /* Fitbit to Apple Health Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Fitbit to Apple Health Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8DD8E7738132B5E8AB258E5B /* ActivityKit.framework */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.framework; name = ActivityKit.framework; path = System/Library/Frameworks/ActivityKit.framework; sourceTree = SDKROOT; };
+		A370888771904C09739AD07E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		C1603D0D89B4469D897A33DC /* SwiftUI.framework */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A2D422E26CC9E4BBA6834D13 /* Exceptions for "Fitbit to Apple Health Widget" folder in "Fitbit to Apple Health Widget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 21B4151442564DDD6187B4B7 /* Fitbit to Apple Health Widget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		608DB9812FC18C0400148FAA /* Fitbit to Apple Health */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = "Fitbit to Apple Health";
+			sourceTree = "<group>";
+		};
+		A7B494AACF87FDFC15D6A41F /* Fitbit to Apple Health Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A2D422E26CC9E4BBA6834D13 /* Exceptions for "Fitbit to Apple Health Widget" folder in "Fitbit to Apple Health Widget" target */,
+			);
+			path = "Fitbit to Apple Health Widget";
+			sourceTree = "<group>";
+		};
+		CC90F1E2804963FAFD51A60C /* Shared Live Activity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = "Shared Live Activity";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		027702C18473AF6BD277E815 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC9BB97014B121C11E7EC680 /* Foundation.framework in Frameworks */,
+				EA2F516028A91AB20486B07B /* WidgetKit.framework in Frameworks */,
+				70E26DA7DB4A708705398123 /* SwiftUI.framework in Frameworks */,
+				D2F82E7A401477B7B358B8D2 /* ActivityKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		608DB97C2FC18C0400148FAA /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A001000000000000000A0001 /* ZIPFoundation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -34,6 +111,9 @@
 			children = (
 				608DB9812FC18C0400148FAA /* Fitbit to Apple Health */,
 				608DB9802FC18C0400148FAA /* Products */,
+				C5C5AC42C2443A0B2CD6761C /* Frameworks */,
+				A7B494AACF87FDFC15D6A41F /* Fitbit to Apple Health Widget */,
+				CC90F1E2804963FAFD51A60C /* Shared Live Activity */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,13 +121,54 @@
 			isa = PBXGroup;
 			children = (
 				608DB97F2FC18C0400148FAA /* Fitbit to Apple Health.app */,
+				78EAC5CBA7EE42147D7E0B7C /* Fitbit to Apple Health Widget.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		667D0455580358BD8D7B77F7 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				A370888771904C09739AD07E /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		C5C5AC42C2443A0B2CD6761C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				667D0455580358BD8D7B77F7 /* iOS */,
+				442672CF4A8B193F36AB77E7 /* WidgetKit.framework */,
+				C1603D0D89B4469D897A33DC /* SwiftUI.framework */,
+				8DD8E7738132B5E8AB258E5B /* ActivityKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		21B4151442564DDD6187B4B7 /* Fitbit to Apple Health Widget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 687022236733F59ABFA2BBD4 /* Build configuration list for PBXNativeTarget "Fitbit to Apple Health Widget" */;
+			buildPhases = (
+				0A56BF49E79BDA26685E74C2 /* Sources */,
+				027702C18473AF6BD277E815 /* Frameworks */,
+				792313FF4B638E7DA6BC128C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A7B494AACF87FDFC15D6A41F /* Fitbit to Apple Health Widget */,
+				CC90F1E2804963FAFD51A60C /* Shared Live Activity */,
+			);
+			name = "Fitbit to Apple Health Widget";
+			productName = "Fitbit to Apple Health Widget";
+			productReference = 78EAC5CBA7EE42147D7E0B7C /* Fitbit to Apple Health Widget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		608DB97E2FC18C0400148FAA /* Fitbit to Apple Health */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 608DB98A2FC18C0500148FAA /* Build configuration list for PBXNativeTarget "Fitbit to Apple Health" */;
@@ -55,16 +176,20 @@
 				608DB97B2FC18C0400148FAA /* Sources */,
 				608DB97C2FC18C0400148FAA /* Frameworks */,
 				608DB97D2FC18C0400148FAA /* Resources */,
+				F24BE557C2364D4D2952A1FE /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				E627C8321711BB4865554D80 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				608DB9812FC18C0400148FAA /* Fitbit to Apple Health */,
+				CC90F1E2804963FAFD51A60C /* Shared Live Activity */,
 			);
 			name = "Fitbit to Apple Health";
 			packageProductDependencies = (
+				A001000000000000000A0003 /* ZIPFoundation */,
 			);
 			productName = "Fitbit to Apple Health";
 			productReference = 608DB97F2FC18C0400148FAA /* Fitbit to Apple Health.app */;
@@ -94,12 +219,16 @@
 			);
 			mainGroup = 608DB9762FC18C0400148FAA;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A001000000000000000A0002 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 608DB9802FC18C0400148FAA /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				608DB97E2FC18C0400148FAA /* Fitbit to Apple Health */,
+				21B4151442564DDD6187B4B7 /* Fitbit to Apple Health Widget */,
 			);
 		};
 /* End PBXProject section */
@@ -112,9 +241,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		792313FF4B638E7DA6BC128C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		0A56BF49E79BDA26685E74C2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		608DB97B2FC18C0400148FAA /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +267,50 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		E627C8321711BB4865554D80 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Fitbit to Apple Health Widget";
+			target = 21B4151442564DDD6187B4B7 /* Fitbit to Apple Health Widget */;
+			targetProxy = D02C66C7366D598212ED2D96 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		5AB81F8EAEC2F06838262924 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Fitbit to Apple Health Widget/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.TakeoutHealthImport.LiveActivities";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		608DB9882FC18C0500148FAA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -244,40 +430,36 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Fitbit to Apple Health/Fitbit_to_Apple_Health.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_CFBundleDisplayName = "Takeout Health Import";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Reads existing samples so the Wipe tab can locate and bulk-remove anything this app previously wrote. Nothing is sent off-device.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Writes steps, distance, heart rate, sleep stages, workouts, active and basal calories, oxygen saturation, respiratory rate, heart rate variability and body weight from your Google Takeout archive into Apple Health. Nothing is sent off-device.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.example.TakeoutHealthImport";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.5;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -286,42 +468,71 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Fitbit to Apple Health/Fitbit_to_Apple_Health.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_CFBundleDisplayName = "Takeout Health Import";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Reads existing samples so the Wipe tab can locate and bulk-remove anything this app previously wrote. Nothing is sent off-device.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Writes steps, distance, heart rate, sleep stages, workouts, active and basal calories, oxygen saturation, respiratory rate, heart rate variability and body weight from your Google Takeout archive into Apple Health. Nothing is sent off-device.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.example.TakeoutHealthImport";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.5;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
+		};
+		E76EE9ADEB6D7CB708CB8DC8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Fitbit to Apple Health Widget/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.TakeoutHealthImport.LiveActivities";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
@@ -344,7 +555,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		687022236733F59ABFA2BBD4 /* Build configuration list for PBXNativeTarget "Fitbit to Apple Health Widget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5AB81F8EAEC2F06838262924 /* Release */,
+				E76EE9ADEB6D7CB708CB8DC8 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A001000000000000000A0002 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.19;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A001000000000000000A0003 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A001000000000000000A0002 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 608DB9772FC18C0400148FAA /* Project object */;
 }
