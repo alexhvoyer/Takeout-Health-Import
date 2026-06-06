@@ -60,7 +60,7 @@ struct ImportView: View {
                 }
                 .scrollBounceBehavior(.basedOnSize)
             }
-            .navigationTitle("Takeout Health Import")
+            .navigationTitle("Health Import")
             .navigationBarTitleDisplayMode(.inline)
         }
         .tint(.pink)

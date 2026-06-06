@@ -448,7 +448,7 @@
 				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Takeout Health Import";
+				INFOPLIST_KEY_CFBundleDisplayName = "Health Import";
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Reads existing samples so the Wipe tab can locate and bulk-remove anything this app previously wrote. Nothing is sent off-device.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Writes steps, distance, heart rate, sleep stages, workouts, active and basal calories, oxygen saturation, respiratory rate, heart rate variability and body weight from your Google Takeout archive into Apple Health. Nothing is sent off-device.";
 				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
@@ -486,7 +486,7 @@
 				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Takeout Health Import";
+				INFOPLIST_KEY_CFBundleDisplayName = "Health Import";
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Reads existing samples so the Wipe tab can locate and bulk-remove anything this app previously wrote. Nothing is sent off-device.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Writes steps, distance, heart rate, sleep stages, workouts, active and basal calories, oxygen saturation, respiratory rate, heart rate variability and body weight from your Google Takeout archive into Apple Health. Nothing is sent off-device.";
 				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
