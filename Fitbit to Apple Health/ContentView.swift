@@ -66,7 +66,7 @@ struct ImportView: View {
         .tint(.pink)
         .fileImporter(
             isPresented: $showFilePicker,
-            allowedContentTypes: [.zip, .xml],
+            allowedContentTypes: [.zip],
             allowsMultipleSelection: false
         ) { result in
             switch result {
@@ -116,7 +116,7 @@ struct ImportView: View {
             Text("Import your fitness history into Apple Health")
                 .font(.title3.weight(.semibold))
                 .multilineTextAlignment(.center)
-            Text("Pick a Google Takeout zip from Fitbit, or a pre-converted Apple Health `export.xml`. Large takeouts take from minutes to a few hours — keep the device plugged in.")
+            Text("Pick a Google Takeout zip from Fitbit. Large takeouts take from minutes to a few hours — keep the device plugged in.")
                 .font(.footnote)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
@@ -131,10 +131,8 @@ struct ImportView: View {
         if let pickedFile {
             VStack(alignment: .leading, spacing: 16) {
                 fileSummaryRow(for: pickedFile)
-                if pickedFile.isZip {
-                    Divider().opacity(0.5)
-                    optionsBox
-                }
+                Divider().opacity(0.5)
+                optionsBox
                 Divider().opacity(0.5)
                 HStack(spacing: 10) {
                     Button {
@@ -178,7 +176,7 @@ struct ImportView: View {
                     Image(systemName: "doc.badge.plus")
                         .font(.title2)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Select Takeout zip or export.xml")
+                        Text("Select Takeout zip")
                             .font(.body.weight(.semibold))
                         Text("Choose a file from Files or iCloud Drive")
                             .font(.caption)
@@ -201,7 +199,7 @@ struct ImportView: View {
 
     private func fileSummaryRow(for file: PickedFile) -> some View {
         HStack(spacing: 14) {
-            Image(systemName: file.isZip ? "doc.zipper" : "doc.text")
+            Image(systemName: "doc.zipper")
                 .font(.title2.weight(.semibold))
                 .foregroundStyle(.pink.gradient)
                 .frame(width: 44, height: 44)
@@ -252,7 +250,7 @@ struct ImportView: View {
                         VStack(alignment: .leading, spacing: 3) {
                             Text("Split calories into Active + Basal")
                                 .font(.subheadline.weight(.semibold))
-                            Text("Uses BMR from your Fitbit profile (Mifflin–St Jeor). Disable to mirror legacy XML behaviour.")
+                            Text("Uses BMR from your Fitbit profile (Mifflin–St Jeor). Disable to log every calorie as Active energy (no Resting split).")
                                 .font(.caption2)
                                 .foregroundStyle(.secondary)
                         }
@@ -511,11 +509,9 @@ struct ImportView: View {
 struct PickedFile: Equatable {
     let url: URL
     let formattedSize: String?
-    let isZip: Bool
 
     init(url: URL) {
         self.url = url
-        self.isZip = url.pathExtension.lowercased() == "zip"
         if let size = Self.fileSize(at: url) {
             self.formattedSize = byteFormatter.string(fromByteCount: size)
         } else {

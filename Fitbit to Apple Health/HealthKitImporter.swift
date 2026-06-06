@@ -28,8 +28,8 @@ final class HealthKitImporter {
     var startedAt: Date?
     var finishedAt: Date?
 
-    /// User-tunable options applied only when the source is a Google Takeout
-    /// zip. Ignored for legacy XML imports.
+    /// User-tunable options for the Google Takeout zip import (category
+    /// selection, date range, BMR calorie split, HR downsample cadence).
     var takeoutOptions = FitbitTakeoutSource.Options.default
 
     @ObservationIgnored private let store = HKHealthStore()
@@ -223,7 +223,6 @@ final class HealthKitImporter {
         let state = ImportState(store: store, report: report)
 
         let takeoutOptions = self.takeoutOptions
-        let isZip = parseURL.pathExtension.lowercased() == "zip"
         let outcome = await withTaskCancellationHandler {
             await withCheckedContinuation { (continuation: CheckedContinuation<ImportOutcome, Never>) in
                 DispatchQueue.global(qos: .userInitiated).async {
@@ -231,15 +230,10 @@ final class HealthKitImporter {
                         state.consume(batch: batch, totalParsed: totalParsed)
                     }
                     do {
-                        if isZip {
-                            let src = FitbitTakeoutSource(url: parseURL,
-                                                          options: takeoutOptions,
-                                                          sink: sink)
-                            try src.run()
-                        } else {
-                            let parser = HealthExportParser(sink: sink)
-                            try parser.parse(url: parseURL)
-                        }
+                        let src = FitbitTakeoutSource(url: parseURL,
+                                                      options: takeoutOptions,
+                                                      sink: sink)
+                        try src.run()
                         if state.isCancelled {
                             continuation.resume(returning: .cancelled)
                         } else {
