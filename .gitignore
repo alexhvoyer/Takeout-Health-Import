@@ -15,6 +15,13 @@ Package.pins
 Package.resolved
 .build/
 
+# Xcode IDE / user state (contains local username, breakpoints, schemes)
+xcuserdata/
+*.xcuserstate
+
+# Local signing credentials — copy Config.local.example.xcconfig to set yours
+Config/Config.local.xcconfig
+
 # AI workflow state (oh-my-claudecode + Claude Code worktrees)
 .omc/
 .claude/

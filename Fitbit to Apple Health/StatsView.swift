@@ -87,7 +87,9 @@ struct StatsView: View {
             Text("What this app has written to Apple Health")
                 .font(.title3.weight(.semibold))
                 .multilineTextAlignment(.center)
-            Text("Counts samples in HealthKit whose source is this app (bundle id `com.example.TakeoutHealthImport`). Samples from your Apple Watch, manual entries and other apps are not counted.")
+            // Bundle ID resolved at runtime so the copy stays correct for
+            // forks (and doesn't hard-code anyone's signing prefix).
+            Text("Counts samples in HealthKit whose source is this app (bundle id `\(Bundle.main.bundleIdentifier ?? "—")`). Samples from your Apple Watch, manual entries and other apps are not counted.")
                 .font(.footnote)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)

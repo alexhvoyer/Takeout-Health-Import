@@ -1,0 +1,20 @@
+// Config.local.example.xcconfig — template for your machine-local signing.
+//
+// Copy this file to `Config.local.xcconfig` (same folder) and fill in your
+// own values. `Config.local.xcconfig` is gitignored, so your credentials
+// never get committed.
+//
+//   cp Config/Config.local.example.xcconfig Config/Config.local.xcconfig
+//
+// Then open the Xcode project and build.
+
+// Your Apple Developer Team ID (10-char alphanumeric). Free personal teams
+// work for sideloading to your own device. Find it in:
+//   Xcode → Settings → Accounts → (your Apple ID) → team row, or
+//   https://developer.apple.com/account → Membership.
+APP_DEVELOPMENT_TEAM = YOUR_TEAM_ID
+
+// A bundle identifier prefix you control. Must be globally unique on Apple's
+// side for an explicit App ID (HealthKit requires explicit, not wildcard).
+// Use reverse-DNS, e.g. com.yourname.TakeoutHealthImport.
+APP_BUNDLE_ID = com.yourname.TakeoutHealthImport

@@ -138,21 +138,49 @@ processes — Apple's documented pattern for cross-process activities.
 
 ```sh
 git clone <this-repo>
+cd "Fitbit to Apple Health"
+
+# Set up your own signing — see "Signing" below
+cp Config/Config.local.example.xcconfig Config/Config.local.xcconfig
+$EDITOR Config/Config.local.xcconfig          # fill in team + bundle ID
+
 open "Fitbit to Apple Health.xcodeproj"
 ```
 
-In Xcode:
+Build & run on a device (iOS 26.0+). Live Activities don't render in the
+simulator. Dependencies resolve automatically via Swift Package Manager
+(ZIPFoundation 0.9.19+).
 
-1. Pick a development team on the **Fitbit to Apple Health** and
-   **Fitbit to Apple Health Widget** targets (Signing & Capabilities).
-2. Change the bundle identifier prefix if you're sideloading
-   (`com.example.TakeoutHealthImport` → your own).
-3. Build & run on a device (iOS 26.0+). Live Activities don't render in
-   the simulator.
+### Signing
 
-Dependencies resolve automatically via Swift Package Manager:
+Signing values live in `.xcconfig` files instead of being hard-coded into
+the project, so you set yours once and never touch the project file:
 
-- ZIPFoundation 0.9.19+
+| File | Tracked? | Purpose |
+|---|---|---|
+| `Config/Config.xcconfig` | ✅ committed | Wired into the project. Holds placeholder defaults (`com.example.…`). **Don't edit.** |
+| `Config/Config.local.example.xcconfig` | ✅ committed | Template you copy. |
+| `Config/Config.local.xcconfig` | ❌ gitignored | Your real Team ID + bundle ID. Overrides the placeholders. |
+
+```
+// Config/Config.local.xcconfig
+APP_DEVELOPMENT_TEAM = ABCDE12345              // your 10-char Team ID
+APP_BUNDLE_ID        = com.yourname.TakeoutHealthImport
+```
+
+The project reads these as `$(APP_DEVELOPMENT_TEAM)` and `$(APP_BUNDLE_ID)`
+(the widget appends `.LiveActivities` automatically). Find your Team ID in
+**Xcode → Settings → Accounts**, or at
+<https://developer.apple.com/account> → Membership. A free personal team
+works for sideloading to your own device — note free-team apps expire after
+7 days and need re-signing.
+
+If you skip this step the project still opens and builds with the
+placeholder IDs, but Xcode will refuse to sign until you supply a team.
+
+> **Note on the bundle ID for HealthKit:** HealthKit requires an *explicit*
+> App ID (not a wildcard), and an explicit App ID is globally unique on
+> Apple's side — so you can't reuse someone else's prefix. Pick your own.
 
 ## Using it
 
@@ -195,12 +223,6 @@ Dependencies resolve automatically via Swift Package Manager:
 - Live Activities can't push updates from a fully-suspended process. The
   on-screen "Paused — open the app to continue" copy is what you'll see if
   you background past the grace window.
-
-## Why is the bundle ID so weird
-
-It's a sideload artefact. The original bundle ID was registered against a
-personal Apple Developer team for testing. Change it to your own before
-shipping anywhere.
 
 ## License
 
