@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0FBC5654D27D86423E4EE8C7 /* Fitbit to Apple Health Widget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 78EAC5CBA7EE42147D7E0B7C /* Fitbit to Apple Health Widget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		0FBC5654D27D86423E4EE8C7 /* Takeout Health Import Widget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 78EAC5CBA7EE42147D7E0B7C /* Takeout Health Import Widget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		70E26DA7DB4A708705398123 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1603D0D89B4469D897A33DC /* SwiftUI.framework */; };
 		A001000000000000000A0001 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = A001000000000000000A0003 /* ZIPFoundation */; };
 		D2F82E7A401477B7B358B8D2 /* ActivityKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8DD8E7738132B5E8AB258E5B /* ActivityKit.framework */; };
@@ -21,7 +21,7 @@
 			containerPortal = 608DB9772FC18C0400148FAA /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 21B4151442564DDD6187B4B7;
-			remoteInfo = "Fitbit to Apple Health Widget";
+			remoteInfo = "Takeout Health Import Widget";
 		};
 /* End PBXContainerItemProxy section */
 
@@ -32,7 +32,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				0FBC5654D27D86423E4EE8C7 /* Fitbit to Apple Health Widget.appex in Embed Foundation Extensions */,
+				0FBC5654D27D86423E4EE8C7 /* Takeout Health Import Widget.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -41,8 +41,8 @@
 
 /* Begin PBXFileReference section */
 		442672CF4A8B193F36AB77E7 /* WidgetKit.framework */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
-		608DB97F2FC18C0400148FAA /* Fitbit to Apple Health.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Fitbit to Apple Health.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		78EAC5CBA7EE42147D7E0B7C /* Fitbit to Apple Health Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Fitbit to Apple Health Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		608DB97F2FC18C0400148FAA /* Takeout Health Import.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Takeout Health Import.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		78EAC5CBA7EE42147D7E0B7C /* Takeout Health Import Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Takeout Health Import Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8DD8E7738132B5E8AB258E5B /* ActivityKit.framework */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.framework; name = ActivityKit.framework; path = System/Library/Frameworks/ActivityKit.framework; sourceTree = SDKROOT; };
 		93006A589134DDDA558A59EC /* Config.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = Config.xcconfig; path = Config/Config.xcconfig; sourceTree = "<group>"; };
 		A370888771904C09739AD07E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
@@ -50,29 +50,29 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		A2D422E26CC9E4BBA6834D13 /* Exceptions for "Fitbit to Apple Health Widget" folder in "Fitbit to Apple Health Widget" target */ = {
+		A2D422E26CC9E4BBA6834D13 /* Exceptions for "Takeout Health Import Widget" folder in "Takeout Health Import Widget" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 21B4151442564DDD6187B4B7 /* Fitbit to Apple Health Widget */;
+			target = 21B4151442564DDD6187B4B7 /* Takeout Health Import Widget */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		608DB9812FC18C0400148FAA /* Fitbit to Apple Health */ = {
+		608DB9812FC18C0400148FAA /* Takeout Health Import */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 			);
-			path = "Fitbit to Apple Health";
+			path = "Takeout Health Import";
 			sourceTree = "<group>";
 		};
-		A7B494AACF87FDFC15D6A41F /* Fitbit to Apple Health Widget */ = {
+		A7B494AACF87FDFC15D6A41F /* Takeout Health Import Widget */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				A2D422E26CC9E4BBA6834D13 /* Exceptions for "Fitbit to Apple Health Widget" folder in "Fitbit to Apple Health Widget" target */,
+				A2D422E26CC9E4BBA6834D13 /* Exceptions for "Takeout Health Import Widget" folder in "Takeout Health Import Widget" target */,
 			);
-			path = "Fitbit to Apple Health Widget";
+			path = "Takeout Health Import Widget";
 			sourceTree = "<group>";
 		};
 		CC90F1E2804963FAFD51A60C /* Shared Live Activity */ = {
@@ -118,10 +118,10 @@
 		608DB9762FC18C0400148FAA = {
 			isa = PBXGroup;
 			children = (
-				608DB9812FC18C0400148FAA /* Fitbit to Apple Health */,
+				608DB9812FC18C0400148FAA /* Takeout Health Import */,
 				608DB9802FC18C0400148FAA /* Products */,
 				C5C5AC42C2443A0B2CD6761C /* Frameworks */,
-				A7B494AACF87FDFC15D6A41F /* Fitbit to Apple Health Widget */,
+				A7B494AACF87FDFC15D6A41F /* Takeout Health Import Widget */,
 				CC90F1E2804963FAFD51A60C /* Shared Live Activity */,
 				015AF20C3955A3BE249CA7FA /* Config */,
 			);
@@ -130,8 +130,8 @@
 		608DB9802FC18C0400148FAA /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				608DB97F2FC18C0400148FAA /* Fitbit to Apple Health.app */,
-				78EAC5CBA7EE42147D7E0B7C /* Fitbit to Apple Health Widget.appex */,
+				608DB97F2FC18C0400148FAA /* Takeout Health Import.app */,
+				78EAC5CBA7EE42147D7E0B7C /* Takeout Health Import Widget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -158,9 +158,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		21B4151442564DDD6187B4B7 /* Fitbit to Apple Health Widget */ = {
+		21B4151442564DDD6187B4B7 /* Takeout Health Import Widget */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 687022236733F59ABFA2BBD4 /* Build configuration list for PBXNativeTarget "Fitbit to Apple Health Widget" */;
+			buildConfigurationList = 687022236733F59ABFA2BBD4 /* Build configuration list for PBXNativeTarget "Takeout Health Import Widget" */;
 			buildPhases = (
 				0A56BF49E79BDA26685E74C2 /* Sources */,
 				027702C18473AF6BD277E815 /* Frameworks */,
@@ -171,17 +171,17 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				A7B494AACF87FDFC15D6A41F /* Fitbit to Apple Health Widget */,
+				A7B494AACF87FDFC15D6A41F /* Takeout Health Import Widget */,
 				CC90F1E2804963FAFD51A60C /* Shared Live Activity */,
 			);
-			name = "Fitbit to Apple Health Widget";
-			productName = "Fitbit to Apple Health Widget";
-			productReference = 78EAC5CBA7EE42147D7E0B7C /* Fitbit to Apple Health Widget.appex */;
+			name = "Takeout Health Import Widget";
+			productName = "Takeout Health Import Widget";
+			productReference = 78EAC5CBA7EE42147D7E0B7C /* Takeout Health Import Widget.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		608DB97E2FC18C0400148FAA /* Fitbit to Apple Health */ = {
+		608DB97E2FC18C0400148FAA /* Takeout Health Import */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 608DB98A2FC18C0500148FAA /* Build configuration list for PBXNativeTarget "Fitbit to Apple Health" */;
+			buildConfigurationList = 608DB98A2FC18C0500148FAA /* Build configuration list for PBXNativeTarget "Takeout Health Import" */;
 			buildPhases = (
 				608DB97B2FC18C0400148FAA /* Sources */,
 				608DB97C2FC18C0400148FAA /* Frameworks */,
@@ -194,15 +194,15 @@
 				E627C8321711BB4865554D80 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				608DB9812FC18C0400148FAA /* Fitbit to Apple Health */,
+				608DB9812FC18C0400148FAA /* Takeout Health Import */,
 				CC90F1E2804963FAFD51A60C /* Shared Live Activity */,
 			);
-			name = "Fitbit to Apple Health";
+			name = "Takeout Health Import";
 			packageProductDependencies = (
 				A001000000000000000A0003 /* ZIPFoundation */,
 			);
-			productName = "Fitbit to Apple Health";
-			productReference = 608DB97F2FC18C0400148FAA /* Fitbit to Apple Health.app */;
+			productName = "Takeout Health Import";
+			productReference = 608DB97F2FC18C0400148FAA /* Takeout Health Import.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -220,7 +220,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 608DB97A2FC18C0400148FAA /* Build configuration list for PBXProject "Fitbit to Apple Health" */;
+			buildConfigurationList = 608DB97A2FC18C0400148FAA /* Build configuration list for PBXProject "Takeout Health Import" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -237,8 +237,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				608DB97E2FC18C0400148FAA /* Fitbit to Apple Health */,
-				21B4151442564DDD6187B4B7 /* Fitbit to Apple Health Widget */,
+				608DB97E2FC18C0400148FAA /* Takeout Health Import */,
+				21B4151442564DDD6187B4B7 /* Takeout Health Import Widget */,
 			);
 		};
 /* End PBXProject section */
@@ -280,8 +280,8 @@
 /* Begin PBXTargetDependency section */
 		E627C8321711BB4865554D80 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = "Fitbit to Apple Health Widget";
-			target = 21B4151442564DDD6187B4B7 /* Fitbit to Apple Health Widget */;
+			name = "Takeout Health Import Widget";
+			target = 21B4151442564DDD6187B4B7 /* Takeout Health Import Widget */;
 			targetProxy = D02C66C7366D598212ED2D96 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -299,7 +299,7 @@
 				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Fitbit to Apple Health Widget/Info.plist";
+				INFOPLIST_FILE = "Takeout Health Import Widget/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"@executable_path/Frameworks",
@@ -442,7 +442,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "Fitbit to Apple Health/Fitbit_to_Apple_Health.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Takeout Health Import/Takeout_Health_Import.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
@@ -480,7 +480,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "Fitbit to Apple Health/Fitbit_to_Apple_Health.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Takeout Health Import/Takeout_Health_Import.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
@@ -525,7 +525,7 @@
 				DEVELOPMENT_TEAM = "$(APP_DEVELOPMENT_TEAM)";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Fitbit to Apple Health Widget/Info.plist";
+				INFOPLIST_FILE = "Takeout Health Import Widget/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"@executable_path/Frameworks",
@@ -549,7 +549,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		608DB97A2FC18C0400148FAA /* Build configuration list for PBXProject "Fitbit to Apple Health" */ = {
+		608DB97A2FC18C0400148FAA /* Build configuration list for PBXProject "Takeout Health Import" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				608DB9882FC18C0500148FAA /* Debug */,
@@ -558,7 +558,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		608DB98A2FC18C0500148FAA /* Build configuration list for PBXNativeTarget "Fitbit to Apple Health" */ = {
+		608DB98A2FC18C0500148FAA /* Build configuration list for PBXNativeTarget "Takeout Health Import" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				608DB98B2FC18C0500148FAA /* Debug */,
@@ -567,7 +567,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		687022236733F59ABFA2BBD4 /* Build configuration list for PBXNativeTarget "Fitbit to Apple Health Widget" */ = {
+		687022236733F59ABFA2BBD4 /* Build configuration list for PBXNativeTarget "Takeout Health Import Widget" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5AB81F8EAEC2F06838262924 /* Release */,

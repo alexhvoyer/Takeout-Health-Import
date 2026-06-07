@@ -99,8 +99,8 @@ Apple Health gets a proper Resting + Active split instead of a single
 Two targets:
 
 ```
-Fitbit to Apple Health/           # main app target (iOS 26.0)
-├── Fitbit_to_Apple_HealthApp.swift   # @main, orphan-LA reaper
+Takeout Health Import/           # main app target (iOS 26.0)
+├── Takeout_Health_ImportApp.swift   # @main, orphan-LA reaper
 ├── RootView.swift                    # TabView host, scenePhase wiring
 ├── ContentView.swift                 # ImportView
 ├── StatsView.swift  WipeView.swift
@@ -119,7 +119,7 @@ Fitbit to Apple Health/           # main app target (iOS 26.0)
 ├── HoldToConfirmButton.swift         # press-and-hold destructive control
 └── DataCategorySection.swift  DateRangeSection.swift
 
-Fitbit to Apple Health Widget/    # widget extension target
+Takeout Health Import Widget/    # widget extension target
 ├── HealthImportWidgetBundle.swift    # @main WidgetBundle
 ├── ImportLiveActivity.swift          # LA + DI for import
 ├── WipeLiveActivity.swift            # LA + DI for wipe
@@ -138,13 +138,13 @@ processes — Apple's documented pattern for cross-process activities.
 
 ```sh
 git clone <this-repo>
-cd "Fitbit to Apple Health"
+cd "Takeout Health Import"
 
 # Set up your own signing — see "Signing" below
 cp Config/Config.local.example.xcconfig Config/Config.local.xcconfig
 $EDITOR Config/Config.local.xcconfig          # fill in team + bundle ID
 
-open "Fitbit to Apple Health.xcodeproj"
+open "Takeout Health Import.xcodeproj"
 ```
 
 Build & run on a device (iOS 26.0+). Live Activities don't render in the
